@@ -1,0 +1,24 @@
+.header-container{
+  background-color: red;
+}
+
+.header-container a{
+  color:white;
+}
+
+.header-container a.active{
+  color:white;
+}
+
+.navbar-container{
+  position:relative;
+}
+.navbar-container > div{
+  position: absolute;
+  right: 1000ex;
+
+}
+
+.services-container{
+  background-color: red;
+}
